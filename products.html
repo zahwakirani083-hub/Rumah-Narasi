@@ -1,0 +1,206 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk - Rumah Narasi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="loader">
+      <div class="loader-content">
+        <i class="fas fa-book-open"></i>
+        <p>Loading...</p>
+      </div>
+    </div>
+
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <i class="fas fa-book"></i>
+            <h2>Rumah Narasi</h2>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="aboutus.html" class="nav-link">About Us</a></li>
+            <li>
+              <a href="products.html" class="nav-link active">Products</a>
+            </li>
+            <li><a href="contactus.html" class="nav-link">Contact Us</a></li>
+          </ul>
+          <div class="header-actions">
+            <div class="search-box search-box-inline-position">
+              <i
+                class="fas fa-search search-icon-products"
+                id="searchIcon"
+              ></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari judul atau penulis..."
+                autocomplete="off"
+              />
+              <div class="autocomplete-list" id="autocompleteList"></div>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+          <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="products-hero">
+      <h1>Koleksi Buku Kami 📚</h1>
+      <p>
+        Temukan buku favoritmu dari fiksi, non-fiksi, hingga seri spesial Harry
+        Potter!
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>17</strong><span>Judul Buku</span></div>
+        <div class="hero-stat"><strong>3</strong><span>Kategori</span></div>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div class="container">
+        <div class="filter-tabs">
+          <button class="tab-btn active" data-category="all">
+            <span>Semua</span>
+          </button>
+          <button class="tab-btn" data-category="fiksi">
+            <span>Fiksi</span>
+          </button>
+          <button class="tab-btn" data-category="nonfiksi">
+            <span>Non-Fiksi</span>
+          </button>
+          <button class="tab-btn special" data-category="harry-potter">
+            <span>Special Series</span>
+          </button>
+        </div>
+        <div class="result-count" id="resultCount">
+          Menampilkan <strong>17</strong> buku
+        </div>
+      </div>
+    </div>
+
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- DETAIL MODAL -->
+    <div id="detailModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeDetail">&times;</span>
+        <div class="detail-body">
+          <img id="detailImage" src="" alt="Cover Buku" />
+          <div class="detail-info">
+            <h2 id="infoTitle"></h2>
+            <div class="detail-price" id="infoPrice"></div>
+            <div class="detail-meta">
+              <div class="detail-meta-row">
+                <span class="meta-label">Penulis</span
+                ><span class="meta-val" id="infoAuthor"></span>
+              </div>
+              <div class="detail-meta-row">
+                <span class="meta-label">Genre</span
+                ><span class="meta-val" id="infoGenre"></span>
+              </div>
+              <div class="detail-meta-row">
+                <span class="meta-label">Terbit</span
+                ><span class="meta-val" id="infoPublished"></span>
+              </div>
+            </div>
+            <div class="detail-synopsis">
+              <div class="syn-label">Sinopsis</div>
+              <p id="infoSynopsis"></p>
+            </div>
+            <button class="add-to-cart detail-add-to-cart" id="detailAddToCart" type="button">
+              Masukkan ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CART MODAL -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h3>Keranjang Belanja</h3>
+          <span class="close-cart" id="closeCart">&times;</span>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: <span id="cartTotal">Rp 0</span></strong>
+          </div>
+          <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+            Checkout <i class="fas fa-arrow-right icon-gap-left-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Rumah Narasi</h3>
+            <p>Toko buku online terbaik untuk semua pecinta buku.</p>
+            <div class="social-links">
+              <a
+                href="https://instagram.com/zhwkrn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://tiktok.com/@zhwkrn7"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+              <a
+                href="https://wa.me/6285658620064"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutus.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Rumah Narasi. Semua hak cipta dilindungi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

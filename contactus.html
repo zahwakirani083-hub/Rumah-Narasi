@@ -1,0 +1,263 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumah Narasi - Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="loader">
+      <div class="loader-content">
+        <i class="fas fa-book-open"></i>
+        <p>Loading...</p>
+      </div>
+    </div>
+
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">
+            <i class="fas fa-book"></i>
+            <h2>Rumah Narasi</h2>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="aboutus.html" class="nav-link">About Us</a></li>
+            <li><a href="products.html" class="nav-link">Products</a></li>
+            <li>
+              <a href="contactus.html" class="nav-link active">Contact Us</a>
+            </li>
+          </ul>
+          <div class="header-actions">
+            <div class="search-box">
+              <i class="fas fa-search" id="searchIcon"></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari judul atau penulis..."
+                autocomplete="off"
+              />
+              <div class="autocomplete-list" id="autocompleteList"></div>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i
+              ><span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+          <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="contact page-top-padding">
+      <div class="container">
+        <h2>📬 Hubungi Kami</h2>
+        <p class="contact-lead">
+          Ada pertanyaan soal pesanan, rekomendasi bacaan, atau ingin
+          menghubungi kami lebih lanjut? Kirim pesan lewat form di bawah.
+        </p>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>📍 Alamat</h4>
+                <p>
+                  Jl. Gub H Bastari Komplek Jaka Permai Blok A1, Palembang,
+                  Sumatera Selatan
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <h4>💬 WhatsApp</h4>
+                <p>
+                  <a
+                    href="https://wa.me/6285658620064"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >085658620064</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>✉️ Email</h4>
+                <p>
+                  <a href="mailto:zahwakirani083@gmail.com"
+                    >zahwakirani083@gmail.com</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input
+              type="text"
+              id="contactName"
+              placeholder="✍️ Nama Lengkap"
+              required
+            />
+            <input
+              type="tel"
+              id="contactPhone"
+              placeholder="📱 Nomor WhatsApp"
+              required
+            />
+            <input
+              type="email"
+              id="contactEmail"
+              placeholder="📧 Email"
+              required
+            />
+            <textarea
+              id="contactMessage"
+              placeholder="💬 Tulis pesan kamu di sini..."
+              rows="5"
+              required
+            ></textarea>
+            <button type="button" class="btn btn-primary" id="contactSubmit">
+              <i class="fas fa-paper-plane icon-gap-8"></i>Kirim
+              Pesan
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div id="successOverlay">
+      <div class="success-modal">
+        <div class="success-sending">
+          <div class="success-spinner"></div>
+          <h2>Mengirim Pesan...</h2>
+          <p>
+            Pesan untuk <span class="s-name" id="sendingName"></span> sedang
+            kami proses.
+          </p>
+        </div>
+        <div class="success-result">
+          <div class="success-check">✓</div>
+          <h2>Pesan Terkirim! 🎉</h2>
+          <p>
+            Halo, <span class="s-name" id="sName"></span>! Pesanmu sudah kami
+            terima dengan baik.
+          </p>
+          <div class="success-info-box">
+            <div class="success-info-row">
+              <i class="fas fa-clock"></i
+              ><span
+                >Kami akan membalas dalam <strong>maksimal 24 jam</strong> ke
+                depan.</span
+              >
+            </div>
+            <div class="success-info-row">
+              <i class="fab fa-whatsapp"></i
+              ><span
+                >Balasan akan dikirim ke <strong>WhatsApp</strong> atau
+                <strong>Email</strong> yang kamu daftarkan.</span
+              >
+            </div>
+            <div class="success-info-row success-info-row-alert">
+              <i class="fas fa-headset"></i
+              ><span
+                >Jika belum dihubungi penjual, silakan hubungi kontak yang
+                tersedia di halaman ini.</span
+              >
+            </div>
+            <div class="success-info-row">
+              <i class="fas fa-heart"></i
+              ><span
+                >Terima kasih sudah menghubungi <strong>Rumah Narasi</strong>!
+                📚</span
+              >
+            </div>
+          </div>
+          <button class="btn-success-close" id="successCloseBtn" type="button">
+            <i class="fas fa-check icon-gap-8"></i>Oke, Mengerti!
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h3>🛒 Keranjang Belanja</h3>
+          <span class="close-cart" id="closeCart">&times;</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p class="cart-empty-message">
+            Belanja dari halaman Products untuk mulai mengisi keranjang.
+          </p>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: <span id="cartTotal">Rp 0</span></strong>
+          </div>
+          <button class="btn btn-primary checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Rumah Narasi</h3>
+            <p>Toko buku online terbaik untuk semua pecinta buku.</p>
+            <div class="social-links">
+              <a
+                href="https://instagram.com/zhwkrn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://tiktok.com/@zhwkrn7"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="TikTok"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+              <a
+                href="https://wa.me/6285658620064"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutus.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Rumah Narasi. Semua hak cipta dilindungi.</p>
+          <p>Kami menjual buku dengan penuh cinta dan dedikasi.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
